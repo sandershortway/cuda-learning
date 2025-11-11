@@ -8,3 +8,4 @@ A comprehensive collection of NVIDIA CUDA programming projects, for me to learn 
 **Difficulty:** Beginner  
 **Concepts:** How to integrate CUDA with CMake 
 - Write reusable CUDA CMake project
+- Print CUDA device properties
